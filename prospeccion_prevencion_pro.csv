@@ -37,9 +37,9 @@ Id,Fecha,Hora,Evento,Ministerio,Ubicacion,Estado,Telefono,Dia_Secuencia,Fecha_Co
 36,20/11/2026,15:51,Los Dragones Taller Automotriz,Taller mecánico,Iquique,Finalizado,56961410340,2,26/11/2026 10:12,,Sin sitio web propio en Google Maps,B
 37,20/11/2026,15:51,"TALLER MECÁNICA ""SALAZAR LTDA""",Taller mecánico,Iquique,Finalizado,56935233176,2,26/11/2026 10:12,,Sin sitio web propio en Google Maps,B
 38,20/11/2026,15:51,DominAuto VS,Taller mecánico,Iquique,Nuevo,56941583889,0,,,Sin sitio web propio en Google Maps,
-39,20/11/2026,15:51,Bobbers GB Chile,Taller mecánico,Iquique,Nuevo,56987360230,0,,,Sin sitio web propio en Google Maps,
+39,20/11/2026,15:51,Bobbers GB Chile,Taller mecánico,Iquique,Contactado,56987360230,1,08/12/2026 17:53,,Sin sitio web propio en Google Maps,A
 40,20/11/2026,15:51,LubriSpeed,Taller mecánico,Iquique,Contactado,56962580099,1,04/12/2026 16:54,,Sin sitio web propio en Google Maps,B
-41,20/11/2026,15:51,Lubricarrs Taller mantenimiento automotriz,Taller mecánico,Iquique,Nuevo,56988682437,0,,,Sin sitio web propio en Google Maps,
+41,20/11/2026,15:51,Lubricarrs Taller mantenimiento automotriz,Taller mecánico,Iquique,Contactado,56988682437,1,08/12/2026 17:53,,Sin sitio web propio en Google Maps,B
 42,20/11/2026,15:51,Farma Frenos,Taller mecánico,Iquique,Nuevo,56987526446,0,,,Sin sitio web propio en Google Maps,
 43,20/11/2026,15:51,Norte Automotriz Iquique,Taller mecánico,Iquique,Nuevo,56965876481,0,,,Sin sitio web propio en Google Maps,
 44,20/11/2026,15:51,Automotriz Paucar,Taller mecánico,Iquique,Nuevo,56990924690,0,,,Sin sitio web propio en Google Maps,
@@ -51,4 +51,4 @@ Id,Fecha,Hora,Evento,Ministerio,Ubicacion,Estado,Telefono,Dia_Secuencia,Fecha_Co
 50,20/11/2026,15:51,Frenos Calderon,Taller mecánico,Iquique,Finalizado,56998652093,2,27/11/2026 11:23,,Sin sitio web propio en Google Maps,A
 51,20/11/2026,15:51,Reparación Inyectores Bombas Sistemas Common Rail Eco-Tech,Taller mecánico,Iquique,Nuevo,56963032154,0,,,Sin sitio web propio en Google Maps,
 52,20/11/2026,15:51,Motor's Service Ltda.,Taller mecánico,Iquique,Contactado,56996351064,1,23/11/2026 17:35,,Sin sitio web propio en Google Maps,B
-53,20/11/2026,15:51,Taller de motos cultura custom chile,Taller mecánico,Iquique,Nuevo,56940607000,0,,,Sin sitio web propio en Google Maps,
+53,20/11/2026,15:51,Taller de motos cultura custom chile,Taller mecánico,Iquique,Contactado,56940607000,1,08/12/2026 17:53,,Sin sitio web propio en Google Maps,A

@@ -30,7 +30,7 @@ Id,Fecha,Hora,Evento,Ministerio,Ubicacion,Estado,Telefono,Dia_Secuencia,Fecha_Co
 29,30/10/2026,10:37,Postres gourmet rancagua,Pastelería,Rancagua,Contactado,56991319748,1,12/11/2026 10:18,,Sin sitio web propio en Google Maps,A
 30,20/11/2026,15:51,Mecánico Automotriz,Taller mecánico,Iquique,Finalizado,56992145959,2,27/11/2026 11:23,,Sin sitio web propio en Google Maps,A
 31,20/11/2026,15:51,TALLER MECANICA AUTOMOTRIZ C&F SPA.,Taller mecánico,Iquique,Contactado,56977192923,1,30/11/2026 11:30,,Sin sitio web propio en Google Maps,B
-32,20/11/2026,15:51,Multiservicios Max,Taller mecánico,Iquique,Contactado,56997180752,1,18/12/2026 11:26,,Sin sitio web propio en Google Maps,A
+32,20/11/2026,15:51,Multiservicios Max,Taller mecánico,Iquique,Finalizado,56997180752,2,21/12/2026 16:30,,Sin sitio web propio en Google Maps,A
 33,20/11/2026,15:51,TALLER AUTOMOTRIZ HCD MOTOR,Taller mecánico,Iquique,Finalizado,56990131279,2,27/11/2026 11:23,,Sin sitio web propio en Google Maps,B
 34,20/11/2026,15:51,ALG Motors,Taller mecánico,Iquique,Finalizado,56967025120,2,30/11/2026 11:30,,Sin sitio web propio en Google Maps,A
 35,20/11/2026,15:51,Taller Mecanico JV,Taller mecánico,Iquique,Finalizado,56949960803,2,30/11/2026 11:30,,Sin sitio web propio en Google Maps,A
@@ -39,8 +39,8 @@ Id,Fecha,Hora,Evento,Ministerio,Ubicacion,Estado,Telefono,Dia_Secuencia,Fecha_Co
 38,20/11/2026,15:51,DominAuto VS,Taller mecánico,Iquique,Contactado,56941583889,1,17/12/2026 13:57,,Sin sitio web propio en Google Maps,A
 39,20/11/2026,15:51,Bobbers GB Chile,Taller mecánico,Iquique,Finalizado,56987360230,2,16/12/2026 09:54,,Sin sitio web propio en Google Maps,A
 40,20/11/2026,15:51,LubriSpeed,Taller mecánico,Iquique,Finalizado,56962580099,2,18/12/2026 16:17,,Sin sitio web propio en Google Maps,B
-41,20/11/2026,15:51,Lubricarrs Taller mantenimiento automotriz,Taller mecánico,Iquique,Contactado,56988682437,1,08/12/2026 17:53,,Sin sitio web propio en Google Maps,B
-42,20/11/2026,15:51,Farma Frenos,Taller mecánico,Iquique,Nuevo,56987526446,0,,,Sin sitio web propio en Google Maps,
+41,20/11/2026,15:51,Lubricarrs Taller mantenimiento automotriz,Taller mecánico,Iquique,Finalizado,56988682437,2,21/12/2026 16:30,,Sin sitio web propio en Google Maps,B
+42,20/11/2026,15:51,Farma Frenos,Taller mecánico,Iquique,Contactado,56987526446,1,21/12/2026 16:30,,Sin sitio web propio en Google Maps,A
 43,20/11/2026,15:51,Norte Automotriz Iquique,Taller mecánico,Iquique,Finalizado,56965876481,2,18/12/2026 11:26,,Sin sitio web propio en Google Maps,B
 44,20/11/2026,15:51,Automotriz Paucar,Taller mecánico,Iquique,Finalizado,56990924690,2,18/12/2026 16:17,,Sin sitio web propio en Google Maps,A
 45,20/11/2026,15:51,Zona cero,Taller mecánico,Iquique,Contactado,56965282970,1,25/11/2026 17:12,,Sin sitio web propio en Google Maps,B
